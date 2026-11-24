@@ -1,0 +1,8 @@
+services:
+  app:
+    build:
+      context: .
+    ports:
+      - "${PORT:-8080}:80"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
